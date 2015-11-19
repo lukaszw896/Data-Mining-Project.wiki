@@ -10,3 +10,5 @@ https://www.overleaf.com/
 https://e.mini.pw.edu.pl/en/node/1673
 http://www.codeproject.com/Articles/70371/Apriori-Algorithm
 http://www2.cs.uregina.ca/~dbd/cs831/notes/itemsets/itemset_apriori.html
+
+New database http://fimi.ua.ac.be/data/
